@@ -1,7 +1,7 @@
 {
- "last_run": "2026-11-16T03:43+00:00",
- "last_posts": 45,
- "last_cost_usd": 0.317,
+ "last_run": "2026-12-02T04:39+00:00",
+ "last_posts": 146,
+ "last_cost_usd": 0.939,
  "pages": [
   "aimsvn",
   "bsopdinhcuchauau",
@@ -16,5 +16,7 @@
   "sigroupvietnam",
   "uca.com.vn",
   "victorydinhcu"
- ]
+ ],
+ "month": "2026-12",
+ "month_cost": 0.939
 }

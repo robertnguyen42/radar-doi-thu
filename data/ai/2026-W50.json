@@ -1,0 +1,268 @@
+{
+ "headline": "Cuộc đua chốt hồ sơ EB-5 trước mốc tăng vốn 01/01/2027 đang nóng: iCanfield, American Plus, AIMS, Kornova, Victory và Maple Leaf đều đẩy thông điệp \"nộp ngay\", trong khi SI chưa có bài EB-5 nào trong tuần. Content hút tương tác nhất thị trường là video hỏi đáp ngắn của Khai Phú và tin chính sách nóng, còn chuỗi bài Visa Bulletin/shutdown đăng lặp của SI gần như 0 tương tác.",
+ "market_trends": [
+  "Thúc giục nộp EB-5 trước 2027: phí I-526E tăng từ 4.675 lên 8.950 USD từ 30/11/2026 [285][365]; vốn tối thiểu dự kiến tăng từ 01/01/2027 [134][199][316]. Đối thủ quy ra tiền tiết kiệm: 'tiết kiệm lên đến 3 tỷ' [40], 'tiết kiệm tới 137.500 USD' [127].",
+  "Khan hiếm và hạn chót ở mảng quốc tịch/cư trú đầu tư: Saint Kitts, Dominica, Antigua ngừng nhận hồ sơ CBI năm 2029 [192][418][421][423]; Grenada đóng năm 2030 [121]; Hungary đề xuất chấm dứt Golden Visa từ 01/01/2027 [400]; Hy Lạp tăng thuế chuyển nhượng lên 15,45% từ 01/07/2027 [214][424][453].",
+  "Thông điệp Schengen làm giá trị cư trú: Síp đủ điều kiện gia nhập Schengen [410][442], Thổ Nhĩ Kỳ tiến gần miễn visa Schengen [441]. Thổ Nhĩ Kỳ có diện cư trú từ 150.000 USD [329][452]. Đây là nhóm tin có tương tác khá cao.",
+  "Sự kiện chủ đề 'chính sách 2027': iCanfield [52], tọa đàm Maple Leaf có thẩm định 1:1 miễn phí [200], BSOP livestream/workshop so sánh 4 thị trường và Landtour 2027 [407][404], Khai Phú chia sẻ EB-3 trước cải tổ PERM ngày 18/12 [434].",
+  "EB-3 cạnh tranh bằng kết quả hồ sơ (LC, I-140) và nội dung cải tổ PERM: Khai Phú 10 LC [426], AIMS 3 LC [275], iCanfield I-140 dưới 2 tháng [57], Victory phân tích PERM [307]. Visa Bulletin 12/2026 thì gần như ai cũng đăng nhưng tương tác thấp [45][201][447]."
+ ],
+ "companies": [
+  {
+   "id": "icanfield",
+   "positioning": "Đơn vị di trú đa thị trường (Mỹ EB-5/EB-3, Canada doanh nhân/PNP, CBI), nhắm nhà đầu tư và doanh nhân.",
+   "this_week": "Ra offer EB-5 'tiết kiệm lên đến 3 tỷ' nếu nộp trước 01/01/2027 [40]. Chính sách trả phí quản lý dự án sau khi I-526E được duyệt [42][48]. Mời sự kiện 'Lộ trình mới, chính sách mới 2027' [52]. Đăng tin phí EB-5 mới [53][54] và ca eCOPR diện PEI [50].",
+   "product": "EB-5 Rural Terra Vi Yosemite (hợp tác GreenCardFund) [42][65]; EB-3 có danh sách việc làm, PWD 14-18 USD/giờ [55][60]; Canada doanh nhân PEI/Alberta [49][77]; quốc tịch Thổ Nhĩ Kỳ [66].",
+   "price": "Canada doanh nhân tỉnh bang từ 100.000 CAD [71]; ưu đãi webinar EB-3 lên đến 70 triệu đồng [60]; phí quản lý dự án EB-5 trả sau [48].",
+   "place": "Facebook là kênh chính, kèm web; sự kiện tại TP.HCM [77] và webinar online [60].",
+   "promotion": "Tin chính sách là loại hút nhất: RCIP Canada 657 thích, 129 bình luận [76]; dự luật trục xuất 109 thích [62]. Ngoài ra dùng countdown sự kiện và recap webinar [55][71].",
+   "threat": "cao",
+   "threat_reason": "Trùng trực tiếp mảng EB-5/EB-3 của SI, có offer giá rõ ràng trước mốc 2027 và có nội dung tạo tương tác lớn nhất thị trường."
+  },
+  {
+   "id": "newachieve",
+   "positioning": "Tư vấn visa tay nghề Úc (482/186) và New Zealand, kèm EB-5; định vị chuyên gia hướng dẫn, rà soát hồ sơ.",
+   "this_week": "Đăng chuỗi bài web hướng dẫn: thời gian xét đề cử 482 [80], thời gian xử lý 186 [81], chuyển 600 sang 482 [82], phụ phí visa Úc 1.500 AUD [85], quốc tịch NZ [84].",
+   "product": "Úc 482/186/DAMA [99][101]; New Zealand Green List, du học định cư [106][105]; EB-5 [111].",
+   "price": "EB-5 800.000 / 1.050.000 USD [111]; visa du học Úc 500 là 2.050 AUD [85].",
+   "place": "Chỉ có website (SEO), không thấy hoạt động Facebook.",
+   "promotion": "Content dạng checklist, hướng dẫn tự kiểm tra, cảnh báo rủi ro trước khi đóng phí [83][95].",
+   "threat": "trung bình",
+   "threat_reason": "Cạnh tranh SEO mảng 186/482 Úc, nơi SI đang khoe ca thành công [0][20]."
+  },
+  {
+   "id": "americanplus",
+   "positioning": "Chuyên EB-5 Mỹ kết hợp thông tin bất động sản Mỹ, phân phối dự án của trung tâm vùng CMB.",
+   "this_week": "Bản tin EB-5 thúc nộp trước 31/12/2026, nêu tiết kiệm tới 137.500 USD [127]. Thêm bài lạm phát đẩy vốn EB-5 tăng năm 2027 [120], dự báo nhà Mỹ 2027 [122] và Grenada đóng CBI [121].",
+   "product": "Dự án CMB Nhóm 103 và Nhóm 106 Edge Bravo Power [135][155]; Cota Vera [148].",
+   "price": "EB-5 TEA 800.000 USD, dự kiến tăng lên 850.000–937.500 USD [134].",
+   "place": "Web và Facebook.",
+   "promotion": "Bản tin tuần 'Di trú & BĐS Mỹ' và cập nhật tiến độ dự án. Tương tác rất thấp (1-5 thích).",
+   "threat": "trung bình",
+   "threat_reason": "Cùng tệp khách EB-5 và cùng thông điệp hạn chót, nhưng sức lan tỏa yếu."
+  },
+  {
+   "id": "usimi",
+   "positioning": "EB-5 và du học Mỹ, dùng góc nhìn CEO Hàn Thái Quyên để xây thương hiệu chuyên gia.",
+   "this_week": "Bài web về 3 thủ tục sau khi mới định cư Mỹ [160].",
+   "product": "EB-5 Rural (Cormont Deer Valley) [184]; kết nối du học và định cư [165].",
+   "price": "EB-5 800.000 USD [173].",
+   "place": "Chỉ có website.",
+   "promotion": "Chuyên mục 'Góc nhìn CEO' [161][168] và tin chính sách F-1, PERM.",
+   "threat": "thấp",
+   "threat_reason": "Hoạt động ít, không có sự kiện hay ưu đãi trong kỳ."
+  },
+  {
+   "id": "mapleleaf",
+   "positioning": "Canada doanh nhân tỉnh bang là chủ lực, mở rộng sang EB-5, Hy Lạp và CBI Caribe.",
+   "this_week": "Đẩy tọa đàm 'Toàn cảnh di trú Mỹ – Canada – Châu Âu trước thềm 2027' với thẩm định 1:1 miễn phí [200][206]. Ra sản phẩm New Brunswick 150.000 CAD [185], cảnh báo Saint Kitts đóng CBI [192] và đăng ca khách mở quán phở tại Saskatchewan [187].",
+   "product": "Canada doanh nhân New Brunswick/Saskatchewan; Golden Visa Hy Lạp; quốc tịch Saint Kitts [220]; EB-5.",
+   "price": "New Brunswick 150.000 CAD [185]; Hy Lạp 250.000 EUR [214]; Saint Kitts 250.000 USD [220].",
+   "place": "Facebook và web; tọa đàm offline tháng 12.",
+   "promotion": "Lấy ca thành công để dẫn sang lời mời tọa đàm, kèm ưu đãi riêng cho khách tham dự. Tương tác thấp (≤6 thích).",
+   "threat": "trung bình",
+   "threat_reason": "Sự kiện đa thị trường tháng 12 nhắm cùng tệp doanh nhân với SI."
+  },
+  {
+   "id": "uca",
+   "positioning": "Định cư Canada diện tay nghề (SINP, không yêu cầu IELTS) cho lao động và gia đình, kèm EB-3, NZ, Úc 482.",
+   "this_week": "Đăng ca gia đình 4 người nhận visa SINP [227] và tin Canada mở 1,14 triệu suất PR [232].",
+   "product": "SINP Existing Worker/Agriculture [235][239]; EB-3 [240]; NZ Green List [244].",
+   "price": "",
+   "place": "Chủ yếu Facebook.",
+   "promotion": "Chuỗi bài chúc mừng khách nhận PR, tương tác 5-9 thích.",
+   "threat": "thấp",
+   "threat_reason": "Tệp lao động tay nghề Canada, ít trùng với tệp nhà đầu tư của SI."
+  },
+  {
+   "id": "aims",
+   "positioning": "Đa thị trường cho chuyên gia và gia đình khá giả: EB-3 Skilled, EB-5, tay nghề Úc, Singapore EP/GIP, châu Âu và Thổ Nhĩ Kỳ.",
+   "this_week": "Đăng ca I-140 sau 16 ngày với premium processing [265] và 3 hồ sơ EB-3 nhận LC [276]. Ra content dự án CMB Nhóm 106 [274], biểu phí EB-5 mới [286], hạn ngạch Other Workers 9.850 visa [267], visa 190/189 Úc [281][289] và EP Singapore [283].",
+   "product": "EB-3 Skilled, EB-5 CMB 106, Úc 189/190/482, Singapore EP/PR/GIP [304], quốc tịch Thổ Nhĩ Kỳ [297], định cư châu Âu [301].",
+   "price": "EB-5 Edge Bravo 800.000 USD [271]; phí I-526E 8.950 USD [285]; Thổ Nhĩ Kỳ 400.000 USD [297].",
+   "place": "Facebook và web.",
+   "promotion": "Ưu đãi đánh giá hồ sơ 1:1 [265]; content cảnh báo lừa 'hoàn vốn EB-5' [284]. Tương tác thấp (2-6 thích).",
+   "threat": "cao",
+   "threat_reason": "Danh mục gần trùng toàn bộ với SI (Mỹ, Úc, châu Âu) và cũng dùng chứng cứ kết quả hồ sơ giống SI."
+  },
+  {
+   "id": "victory",
+   "positioning": "EB-3 Mỹ, Malta MPRP, Hy Lạp, Canada; định vị qua giải đáp chuyên môn và quan hệ với cơ quan di trú.",
+   "this_week": "Đăng phân tích đề xuất thay đổi PERM với EB-3 [308], EB-3 'cả gia đình từ một công việc' [311], vốn EB-5 điều chỉnh 2027 [316], Saint Kitts dừng CBI [315] và hỏi đáp Start-Up Visa Canada [306].",
+   "product": "EB-3, EB-5, Malta MPRP [323], Golden Visa Hy Lạp [333], cư trú Thổ Nhĩ Kỳ [329].",
+   "price": "EB-5 800.000 / 1.050.000 USD [316]; Hy Lạp 250.000 / 400.000 / 800.000 EUR [333]; Thổ Nhĩ Kỳ 150.000 USD [329].",
+   "place": "Facebook và web.",
+   "promotion": "Dạng hỏi đáp tình huống; recap buổi đón Cục trưởng Di trú Malta [326]. Tương tác ≤8 thích.",
+   "threat": "trung bình",
+   "threat_reason": "Trùng mảng EB-3 và thường trú châu Âu của SI, nhưng lan tỏa thấp."
+  },
+  {
+   "id": "kornova",
+   "positioning": "Chuyên EB-5 cho gia đình Việt, kể cả người đang ở Mỹ (H-1B, F-1); nội dung tư vấn rủi ro, giọng chuyên gia.",
+   "this_week": "Dày bài EB-5 thực dụng: phí I-526E tăng lên 8.950 USD [366], giữ song tịch [348], hỏi gì khi dự án chưa có I-956F [345], dự án 'còn suất' [349], PERM bị sửa nên cân nhắc EB-5 [351], về Việt Nam cuối năm cần kiểm tra gì [356] và tiến độ 550 West Chelsea [364].",
+   "product": "Dự án EB-5 Casa Doa [375], 550 West Chelsea [362].",
+   "price": "Phí USCIS I-526E 8.950 USD [365].",
+   "place": "Facebook là chính, có web.",
+   "promotion": "Bài nào cũng kêu gọi 'nhắn Kornova'; ưu đãi rà soát ngân sách và tiến độ [365]. Bài F-1 nối sang EB-5 đạt 21 thích [380].",
+   "threat": "trung bình",
+   "threat_reason": "Cạnh tranh tệp EB-5, có góc tiếp cận người đang ở Mỹ mà SI chưa khai thác."
+  },
+  {
+   "id": "bsop",
+   "positioning": "Đầu tư bất động sản lấy cư trú/quốc tịch (Hy Lạp, Síp, Thổ Nhĩ Kỳ, UAE, Malta) cho nhà đầu tư giàu.",
+   "this_week": "Chạy chuỗi BSOP EXPO 7: livestream/workshop so sánh 4 thị trường [407][416], workshop Thổ Nhĩ Kỳ [390], Landtour khảo sát Tết 2027 [404] và sự kiện Greece Property Collection tại TP.HCM [388]. Ra dự án độc quyền Avio Plaza Síp [385]. Đăng tin nóng Hungary [402] và Síp vào Schengen [410].",
+   "product": "BĐS Síp kèm thẻ xanh, Hy Lạp Golden Visa, Thổ Nhĩ Kỳ, Malta thường trú [397], so sánh 27 quốc tịch EU [394].",
+   "price": "Avio Plaza từ 224.000 EUR, mức thẻ xanh Síp 312.000 EUR [385].",
+   "place": "Facebook, web, sự kiện TP.HCM và Quảng Ninh [422], online, landtour ở nước ngoài.",
+   "promotion": "Ưu đãi hoàn 19% VAT, cam kết cho thuê 3%/năm trong 2 năm [385]. Livestream đạt 52 thích, 32 bình luận [407]; tin Saint Kitts 64 thích [423], Hy Lạp tăng thuế 60 thích [424].",
+   "threat": "trung bình",
+   "threat_reason": "Cạnh tranh mảng cư trú/quốc tịch châu Âu của SI bằng sự kiện dày đặc và mô hình landtour."
+  },
+  {
+   "id": "khaiphu",
+   "positioning": "EB-3 và EB-5 Mỹ là trọng tâm, kèm CBI, Thổ Nhĩ Kỳ, Síp; định vị 'Uy tín – Minh bạch – Tận tâm'.",
+   "this_week": "Đăng 10 khách EB-3 nhận LC [428] và mời buổi chia sẻ EB-3 trước cải tổ PERM ngày 18/12 [436]. Video ngắn #60sdinhcu đạt tương tác cao nhất tuần: thời gian chờ EB-3 298 thích [446], rủi ro bị từ chối khi phỏng vấn 261 thích [429]. Thêm tin Thổ Nhĩ Kỳ – Schengen [441], Argentina mở CBI [432] và phí EB-5 tăng gấp đôi [425].",
+   "product": "EB-3, EB-5, cư trú Thổ Nhĩ Kỳ [452], Síp, Hy Lạp.",
+   "price": "EB-5 800.000 USD [462]; cư trú Thổ Nhĩ Kỳ 150.000 USD [452].",
+   "place": "Facebook (video ngắn), web, sự kiện TP.HCM.",
+   "promotion": "Video hỏi đáp ngắn về nỗi lo phỏng vấn, public charge, thời gian chờ thường đạt 100-300 thích [449][452]; tin nóng như shutdown 228 thích [456].",
+   "threat": "cao",
+   "threat_reason": "Trùng mảng EB-3/EB-5 của SI và đang thắng rõ rệt về tương tác nhờ định dạng video ngắn."
+  }
+ ],
+ "si_actions": [
+  {
+   "action": "Tung ngay chiến dịch 'Chốt EB-5 trước 01/01/2027': bảng tính chi phí cũ/mới (phí I-526E, mức vốn), kêu gọi giữ suất và tư vấn ngân sách 1:1 trong tháng 12.",
+   "why": "Ít nhất 6 đối thủ đang khai thác mốc này, có cả offer quy ra tiền. SI tuần này chỉ nhắc EB-5 trong Visa Bulletin.",
+   "sources": [
+    {
+     "title": "TIẾT KIỆM LÊN ĐẾN 3 TỶ ĐỒNG KHI NỘP HỒ SƠ EB-5 TRƯỚC NGÀY 01/01/2027",
+     "url": "https://www.facebook.com/reel/1625575056252096/",
+     "company": "icanfield"
+    },
+    {
+     "title": "BẢN TIN DI TRÚ & BẤT ĐỘNG SẢN MỸ TUẦN 4 THÁNG 11/2026",
+     "url": "https://www.facebook.com/muanhamy.vn/posts/pfbid0267cyMYS5Ezf7YBny1MPqRfNtu4nC388RkF8akMo7xHkX64Qy9avqqvLKq4JbDMXTl",
+     "company": "americanplus"
+    },
+    {
+     "title": "BIỂU PHÍ EB-5 MỚI CHÍNH THỨC CÓ HIỆU LỰC TỪ HÔM NAY 30/11/2026",
+     "url": "https://www.facebook.com/aimsvn/posts/pfbid0VMpY7TtuZCaAePkGH5Jhu21P6yPJQLqiDwAcdyKciWfH1FhrKaLRRc3uULgxvz8fl",
+     "company": "aims"
+    },
+    {
+     "title": "🇺🇸 Với nhà đầu tư qua Trung tâm Vùng, tổng phí USCIS khi nộp I-526E lần đầu tăng từ 4.675 USD lên 8.950 USD, gồm:",
+     "url": "https://www.facebook.com/kornova.tuvanditru/posts/pfbid0CMYXSQXMHqV2qxKAjzxtAioYthKDYxyFG9Lh1FC8Snds9JNGun9ushsF8sUswFSpl",
+     "company": "kornova"
+    }
+   ]
+  },
+  {
+   "action": "Sản xuất series video ngắn hỏi đáp (thời gian chờ EB-3, câu hỏi phỏng vấn, public charge, hồ sơ 186 khó) thay cho việc đăng lại cùng một bài nhiều lần.",
+   "why": "Video hỏi đáp của Khai Phú đạt 230-300 thích/bài. Chuỗi bài shutdown và Visa Bulletin của SI đăng lặp 8-10 lần vẫn gần 0 tương tác.",
+   "sources": [
+    {
+     "title": "Làm EB-3 chờ bao nhiêu năm mới được đi Mỹ? #60sdinhcu #dinhcumy #visamy #dinhcumyeb3 #eb3",
+     "url": "https://www.facebook.com/reel/4574522249542334/",
+     "company": "khaiphu"
+    },
+    {
+     "title": "Hồ sơ đầy đủ nhưng có thể bị từ chối visa định cư Mỹ vì vài câu hỏi? #60sdinhcu #immigration #dinhcumy #visamy #eb5",
+     "url": "https://www.facebook.com/reel/1659054129094778/",
+     "company": "khaiphu"
+    },
+    {
+     "title": "Xin visa định cư mà không có việc làm tại Mỹ thì sẽ bị từ chối visa #60sdinhcu #publiccharge #phongvandinhcumy #dinhcumy #visamy",
+     "url": "https://www.facebook.com/reel/2094939974527325/",
+     "company": "khaiphu"
+    },
+    {
+     "title": "CHÍNH PHỦ MỸ TRƯỚC HẠN CHÓT NGÂN SÁCH 11/12: HỒ SƠ ĐỊNH CƯ CÓ BỊ ẢNH HƯỞNG?",
+     "url": "https://www.facebook.com/SIGroupLaoDong/posts/pfbid02sskheykqQYWtJnxa8MfgERJhMKZHwRH4oScYeWi5PBTtsm623TDCARkqZgKTJycyl",
+     "company": "si"
+    }
+   ]
+  },
+  {
+   "action": "Tổ chức livestream/workshop 'So sánh quốc tịch châu Âu & Monaco cho doanh nhân', lồng tin Schengen và hạn chót Hungary/Caribe, kèm thẩm định hồ sơ 1:1.",
+   "why": "Monaco là content tốt nhất của SI (50 thích). Livestream so sánh thị trường của BSOP đạt 32 bình luận, tin Schengen/Hy Lạp/Saint Kitts tương tác cao. SI chưa có sự kiện nào trong tháng 12.",
+   "sources": [
+    {
+     "title": "💎 SỞ HỮU QUỐC TỊCH MONACO DANH GIÁ: XÁC LẬP VỊ THẾ CÔNG DÂN TẠI QUỐC GIA CÓ 40% CƯ DÂN LÀ TRIỆU PHÚ",
+     "url": "https://www.facebook.com/SIGroupDauTu/posts/pfbid0xFZXwNrjZwYHTsMipE2wmLueFX3UoVPJZdJG7kniXoi7vuKoYi7D1MxNr8BeV98hl",
+     "company": "si"
+    },
+    {
+     "title": "📌 GIẢI MÃ 4 THỊ TRƯỜNG ĐẦU TƯ BẤT ĐỘNG SẢN NHẬN QUYỀN CƯ TRÚ",
+     "url": "https://www.facebook.com/BSOPdinhcuchauau/videos/1191273576889352/",
+     "company": "bsop"
+    },
+    {
+     "title": "🔥ỦY BAN CHÂU ÂU XÁC NHẬN SÍP HOÀN THÀNH TOÀN BỘ ĐIỀU KIỆN GIA NHẬP SCHENGEN 👇👇👇",
+     "url": "https://www.facebook.com/BSOPdinhcuchauau/posts/pfbid08kQdg18EyxrazFo3z6mwjyLHAjGiNoDF8YJKZ47Bs461WyNfSUSPwQgnKrSTeZxTl",
+     "company": "bsop"
+    },
+    {
+     "title": "🇹🇷 Thổ Nhĩ Kỳ tiến gần hơn đến miễn Visa Schengen",
+     "url": "https://www.facebook.com/khaiphuimmigration/posts/pfbid02GJZL1tDtAkJcU2B59DpMJjbE9YvxAfvLZVzgrQTXFnjsmptktNGWwSRyJ9eZAqwKl",
+     "company": "khaiphu"
+    }
+   ]
+  },
+  {
+   "action": "Mở webinar EB-3 về cải tổ PERM trước ngày 18/12 để đón đầu sự kiện của Khai Phú, dùng 9 LC tháng 11 và ca 186/888 của SI làm bằng chứng, kèm ưu đãi cho khách đăng ký.",
+   "why": "Khai Phú, AIMS và Victory đều đang dùng chủ đề PERM và kết quả LC để thu khách EB-3. iCanfield có ưu đãi webinar 70 triệu.",
+   "sources": [
+    {
+     "title": "🇺🇸 ĐỊNH CƯ MỸ EB-3 TRƯỚC NHỮNG THAY ĐỔI LỚN: CƠ HỘI HAY THÁCH THỨC CHO NGƯỜI NỘP HỒ SƠ",
+     "url": "https://www.facebook.com/khaiphuimmigration/posts/pfbid0zGk1wu8WMLMHhfANHVEWL7DrTJPTKomdobaUpNDTdCrvwH8jn7fQgVcZXg3NP1eal",
+     "company": "khaiphu"
+    },
+    {
+     "title": "🎉 KHAI PHÚ CHÚC MỪNG 10 KHÁCH HÀNG EB-3 NHẬN CHỨNG NHẬN LAO ĐỘNG (LABOR CERTIFICATION – LC) 🇺🇸",
+     "url": "https://www.facebook.com/khaiphuimmigration/posts/pfbid02TySce252Cq2XGX6CZXKBQ2SpzzRn2ZgmPJntgUwbtXbGEMdCkZmyaYCY7JXApVXZl",
+     "company": "khaiphu"
+    },
+    {
+     "title": "TIN VUI NHÂN BA – 3 HỒ SƠ EB-3 SKILLED CÙNG NHẬN CHẤP THUẬN LC 🇺🇸",
+     "url": "https://www.facebook.com/aimsvn/posts/pfbid02QQbcjhKgC1EcvhdwpJqQBpZN4drfg9zUDf6ZG9YsuZJ8gf5p2DP7wCtRuNomeKYnl",
+     "company": "aims"
+    },
+    {
+     "title": "MỸ ĐỀ XUẤT THAY ĐỔI QUY TRÌNH PERM: HỒ SƠ EB-3 SẼ CHỊU TÁC ĐỘNG NHƯ THẾ NÀO?",
+     "url": "https://www.facebook.com/victorydinhcu/posts/pfbid02UU4CNMT5H3bBf53LscmivHWktvrG5NE51pLmoqUwsPmtDm6fRM7qpBJ2z1jF3fMMl",
+     "company": "victory"
+    }
+   ]
+  },
+  {
+   "action": "Bổ sung content tin chính sách nóng có góc nhìn riêng (Canada RCIP, đề xuất xóa lệnh trục xuất, Caribe đóng CBI) và đăng một bản duy nhất, đầu tư hình ảnh.",
+   "why": "Tin chính sách là loại nội dung kéo tương tác lớn nhất: RCIP của iCanfield 657 thích, 129 bình luận; tin trục xuất 109-236 thích.",
+   "sources": [
+    {
+     "title": "🇨🇦 CANADA CHÍNH THỨC ĐƯA RCIP THÀNH CHƯƠNG TRÌNH ĐỊNH CƯ LÂU DÀI, DỰ KIẾN 5.500 SUẤT PR NĂM 2027",
+     "url": "https://www.facebook.com/icanfield.vn/posts/pfbid028YAXSsr3P62TmNBZPn4EJGkWW37s8RdHjB3at24cgEamQPs8PkTkutrGVsGdj4G1l",
+     "company": "icanfield"
+    },
+    {
+     "title": "🇺🇲DỰ LUẬT MỚI TẠI MỸ: LỆNH TRỤC XUẤT CÓ THỂ HẾT HIỆU LỰC SAU 10 NĂM",
+     "url": "https://www.facebook.com/icanfield.vn/posts/pfbid0z96biUfBXUhTmeXf3Btvuu5D8w3ibU2N9K42rNa1qpEZQ4XWhjSJ7aWH2aiZbs7gl",
+     "company": "icanfield"
+    },
+    {
+     "title": "🇺🇸 Mỹ đề xuất xóa lệnh trục xuất sau 10 năm, mở thêm cơ hội nhận thẻ xanh!",
+     "url": "https://www.facebook.com/khaiphuimmigration/posts/pfbid031DM2SmxZGLf6hTXNqbi8J4eZBwEUjaCX6YgwjCMQJLn4DSag51YgxYLHZJiVfWFvl",
+     "company": "khaiphu"
+    },
+    {
+     "title": "3 QUỐC GIA CARIBE CÙNG ẤN ĐỊNH THỜI ĐIỂM KẾT THÚC CHƯƠNG TRÌNH QUỐC TỊCH ĐẦU TƯ",
+     "url": "https://www.facebook.com/BSOPdinhcuchauau/posts/pfbid02n45Nb6Ub3mJRUQo7h773EXZKFHJQofuYh1PDDmig4rjwLh88hgukoha4iTPKxMFel",
+     "company": "bsop"
+    }
+   ]
+  }
+ ],
+ "model": "claude-opus-5-5",
+ "generated": "2026-12-07T03:38+00:00",
+ "week": "2026-W50"
+}

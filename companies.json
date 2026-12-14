@@ -84,7 +84,7 @@
    "id": "kornova",
    "name": "Kornova",
    "web": "https://kornova-viet.com",
-   "feed": "https://kornova-viet.com/feed/",
+   "sitemap": "https://kornova-viet.com/sitemap-bai-viet.xml",
    "q": "\"Kornova\"",
    "fb": "https://www.facebook.com/kornova.tuvanditru"
   },

@@ -158,6 +158,53 @@ def parse_rss(xml, cid, src):
     return out
 
 
+def parse_sitemap(c):
+    """Web không còn RSS (Kornova): đọc sitemap bài viết, mở các bài mới sửa trong 21 ngày để lấy tiêu đề + ngày đăng gốc.
+    data/web_seen.json nhớ bài đã mở để mỗi giờ không tải lại."""
+    p = DATA / "web_seen.json"
+    seen = json.loads(p.read_text("utf-8")) if p.exists() else {}
+    since = (NOW - timedelta(days=21)).date().isoformat()
+    rows = re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", get(c["sitemap"]))
+    todo = sorted(((d[:10], html.unescape(u)) for u, d in rows if d[:10] >= since and html.unescape(u).startswith(c["web"] + "/")), reverse=True)
+    if not rows:
+        print(f"  ! {c['sitemap']}: sitemap trống hoặc đổi định dạng", file=sys.stderr)
+        return []
+    out, opened = [], 0
+    for _, url in todo:
+        if url in seen:
+            continue
+        if opened >= 120:
+            break
+        opened += 1
+        page = get(url)
+        time.sleep(.5)
+        if not page:
+            continue
+        when = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
+        title = re.search(r'<meta property="og:title" content="([^"]+)"', page)
+        seen[url] = NOW.date().isoformat()
+        if not when or not title:
+            continue
+        try:
+            d = datetime.fromisoformat(when.group(1).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        d = (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+        if d < NOW - timedelta(days=KEEP_DAYS):
+            continue
+        desc = re.search(r'<meta name="description" content="([^"]*)"', page)
+        art = re.search(r"<article[\s\S]*?</article>", page)
+        link = url.rstrip("/")  # giống link đã lưu từ RSS cũ để không trùng bài
+        out.append({"id": hashlib.md5(link.encode()).hexdigest()[:12], "company": c["id"], "src": "web", "outlet": "",
+                    "title": re.sub(r"\s*[|·]\s*" + re.escape(c["name"]) + r"\s*$", "", clean(title.group(1))), "url": link, "date": d.isoformat(timespec="seconds"), "cats": [],
+                    "summary": (clean(desc.group(1) if desc else "") + " " + clean(art.group(0) if art else ""))[:1500]})
+    DATA.mkdir(exist_ok=True)
+    keep = {u for _, u in todo}
+    p.write_text(json.dumps({u: d for u, d in seen.items() if u in keep}, ensure_ascii=False, indent=0), "utf-8")
+    print(f"  sitemap: mở {opened} trang, {len(out)} bài trong {KEEP_DAYS} ngày")
+    return out
+
+
 def news_url(q):
     return ("https://news.google.com/rss/search?" +
             urllib.parse.urlencode({"q": f"{q} when:60d", "hl": "vi", "gl": "VN", "ceid": "VN:vi"}))
@@ -346,6 +393,8 @@ def main():
                 new += x
                 if len(x) < 5:
                     break
+        if c.get("sitemap"):
+            new += parse_sitemap(c)
         if c.get("q"):
             new += [i for i in parse_rss(get(news_url(c["q"])), c["id"], "news")
                     if RELEVANT.search(i["title"] + " " + i["summary"])]

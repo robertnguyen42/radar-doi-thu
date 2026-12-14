@@ -19,7 +19,7 @@ def e(s):  # bỏ chú thích [n] và escape
 
 
 def no_si(s):  # bỏ vế so sánh với SI trong câu tiêu điểm
-    s = re.split(r"[,;.]? [Tt]rong khi (?:đó, )?[^.]*\bSI\b", s)[0]
+    s = re.split(r"[,;.]? (?:[Tt]rong khi (?:đó, )?|còn )[^.]*\bSI\b", s)[0]
     return re.sub(r" cao gấp [^.,]*\bSI\b", " cao nhất", s).rstrip(". ") + "."
 
 

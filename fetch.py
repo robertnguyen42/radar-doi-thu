@@ -180,7 +180,9 @@ def parse_sitemap(c):
         time.sleep(.5)
         if not page:
             continue
-        when = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
+        # vài bài mới chỉ ghi ngày sửa, không ghi ngày đăng → dùng ngày sửa
+        when = (re.search(r'"datePublished"\s*:\s*"([^"]+)"', page) or
+                re.search(r'"dateModified"\s*:\s*"([^"]+)"', page))
         title = re.search(r'<meta property="og:title" content="([^"]+)"', page)
         seen[url] = NOW.date().isoformat()
         if not when or not title:

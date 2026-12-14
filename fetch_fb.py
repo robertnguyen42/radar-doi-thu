@@ -53,6 +53,27 @@ def first_line(text, n=140):
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
 
 
+def fb_key(i):
+    """Khoá nhận diện 1 bài: Facebook trả link pfbid khác nhau cho cùng bài mỗi lần quét, nên không so bằng link."""
+    page = i["outlet"].split(" · ")[1] if " · " in i["outlet"] else norm(i["url"]).split("/")[0]
+    return i["company"], page, i["date"], i["title"]
+
+
+def dedupe_fb(items):
+    """Gộp bài Facebook trùng: giữ bản lưu trước (ưu tiên bản AI đã đọc), lấy số tương tác cao nhất."""
+    out, seen = [], {}
+    for i in sorted(items, key=lambda i: "ai" not in i):
+        if i["src"] != "facebook":
+            out.append(i)
+        elif (k := fb_key(i)) in seen:
+            a, b = seen[k].get("eng") or {}, i.get("eng") or {}
+            seen[k]["eng"] = {x: max(a.get(x, 0), b.get(x, 0)) for x in ("likes", "comments", "shares", "views")}
+        else:
+            seen[k] = i
+            out.append(i)
+    return sorted(out, key=lambda i: i["date"], reverse=True)
+
+
 def main():
     if not os.environ.get("APIFY_TOKEN"):
         print("Chưa có APIFY_TOKEN, bỏ qua Facebook.")
@@ -105,6 +126,8 @@ def main():
 
     p = DATA / "items.json"
     items = {i["id"]: i for i in json.loads(p.read_text("utf-8"))} if p.exists() else {}
+    items = {i["id"]: i for i in dedupe_fb(items.values())}
+    known = {fb_key(i): i for i in items.values() if i["src"] == "facebook"}
     added = updated = dropped = 0
     for x in posts:
         page = norm(x.get("inputUrl")) if norm(x.get("inputUrl")) in pages else norm(x.get("facebookUrl"))
@@ -122,14 +145,16 @@ def main():
         iid = hashlib.md5(url.encode()).hexdigest()[:12]
         eng = {"likes": x.get("likes") or 0, "comments": x.get("comments") or 0,
                "shares": x.get("shares") or 0, "views": x.get("viewsCount") or 0}
-        if iid in items:
-            items[iid]["eng"] = eng
+        item = {"id": iid, "company": cid, "src": "facebook", "outlet": f"Facebook · {page}",
+                "title": first_line(text), "url": url,
+                "date": datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat(timespec="seconds"),
+                "cats": [], "summary": re.sub(r"\s+", " ", text)[:1500], "eng": eng}
+        old = items.get(iid) or known.get(fb_key(item))
+        if old:
+            old["eng"] = eng
             updated += 1
             continue
-        items[iid] = {"id": iid, "company": cid, "src": "facebook", "outlet": f"Facebook · {page}",
-                      "title": first_line(text), "url": url,
-                      "date": datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat(timespec="seconds"),
-                      "cats": [], "summary": re.sub(r"\s+", " ", text)[:1500], "eng": eng}
+        items[iid] = known[fb_key(item)] = item
         added += 1
     DATA.mkdir(exist_ok=True)
     p.write_text(json.dumps(sorted(items.values(), key=lambda i: i["date"], reverse=True), ensure_ascii=False, indent=0), "utf-8")

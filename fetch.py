@@ -11,6 +11,8 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from fetch_fb import dedupe_fb
+
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 KEEP_DAYS = 365
@@ -330,7 +332,7 @@ def main():
     tax = load_tax()
     comps = json.loads((ROOT / "companies.json").read_text("utf-8"))["companies"]
     p = DATA / "items.json"
-    old = {i["id"]: i for i in json.loads(p.read_text("utf-8"))} if p.exists() else {}
+    old = {i["id"]: i for i in dedupe_fb(json.loads(p.read_text("utf-8")))} if p.exists() else {}
     homes, new = {}, []
     for c in comps:
         print("•", c["name"])

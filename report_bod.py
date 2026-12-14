@@ -15,11 +15,11 @@ today = date.today()
 
 
 def e(s):  # bỏ chú thích [n] và escape
-    return html.escape(re.sub(r"\s*\[\d+\](?:\[\d+\])*", "", s or "")).strip()
+    return html.escape(re.sub(r"(?:\s*\[\d+(?:\s*[-–,]\s*\d+)*\])+", "", s or "")).strip()
 
 
 def no_si(s):  # bỏ vế so sánh với SI trong câu tiêu điểm
-    s = re.split(r"[,;]? trong khi [^.]*\bSI\b", s)[0]
+    s = re.split(r"[,;.]? [Tt]rong khi (?:đó, )?[^.]*\bSI\b", s)[0]
     return re.sub(r" cao gấp [^.,]*\bSI\b", " cao nhất", s).rstrip(". ") + "."
 
 

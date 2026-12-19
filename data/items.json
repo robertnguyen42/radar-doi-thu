@@ -1,5 +1,64 @@
 [
 {
+"id": "8ff65d9477a1",
+"company": "newachieve",
+"src": "web",
+"outlet": "",
+"title": "Định cư New Zealand cần bao nhiêu tiền? Dự toán theo từng diện",
+"url": "https://newachieve.vn/dinh-cu-new-zealand-can-bao-nhieu-tien/",
+"date": "2026-12-19T02:49:18+00:00",
+"cats": [
+"Định cư New Zealand"
+],
+"summary": "Định cư New Zealand cần bao nhiêu tiền? Tìm hiểu chi phí hồ sơ, visa, vốn đầu tư và cách dự trù ngân sách cho cá nhân, gia đình theo từng lộ trình. Định cư New Zealand cần bao nhiêu tiền? Nếu thuê nhà ở Avondale, Auckland, một người đi làm theo diện AEWV cần dự trù khoảng 12.525 NZD (≈ 173,97 triệu đồng) cho phí visa, một lần đánh giá bằng cấp, tiền cọc, tiền thuê nhà, thực phẩm và đi lại trong 13 tuần. Với gia đình bốn người cùng xin cư trú diện tay nghề, con số minh họa là 22.726 NZD (≈ 315,66 triệu đồng) . Cả hai ví dụ đều chưa tính vé máy bay, điện nước, y tế và các khoản tùy hồ sơ. Nếu chọn diện đầu tư, gia đình cần tính riêng số vốn phải đầu tư và số tiền có thể dùng để trang trải cuộc sống. Bảng dưới đây giúp bạn chọn kịch bản gần với mình trước khi điền các khoản còn thiếu. Mục lục 1. Ước tính ngân sách theo diện visa và số người đi cùng 2. Tách tiền phải chi khỏi số vốn cần có 3. Lập lịch chi tiền từ lúc chuẩn bị hồ sơ đến khi ổn định cuộc sống 4. Ba ví dụ tính ngân sách cho 13 tuần đầu tại Auckland 5. Kiểm tra ngân sách nếu thu nhập đến muộn 6. Câu hỏi thường gặp về chi phí định cư New Zealand 1. Ước tính ngân sách theo diện visa và số người đi cùng Các ví dụ dùng mức phí khởi điểm do Cơ quan Di trú New Zealand (INZ) công bố, giả định chưa có thu nhập trong 13 tuần đầu. Tiền nhà, thực phẩm, đi lại và tiền cọc cộng lại là 10.540 NZD cho một người hoặc 16.276 NZD cho gia đình hai vợ chồng và hai con. Mục 4 trình bày từng phép tính. Tổng tiền bạn cần chuẩn bị bằng các ",
+"programs": [
+"nz_work"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [
+"12.525 NZD",
+"173,97 triệu đồng",
+"22.726 NZD",
+"315,66 triệu đồng"
+],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Hướng dẫn / Kiến thức"
+],
+"ai": {
+"programs": [
+"Visa lao động AEWV New Zealand",
+"Định cư New Zealand diện tay nghề",
+"Định cư New Zealand diện đầu tư"
+],
+"prices": [
+{
+"program": "Visa lao động AEWV New Zealand",
+"amount": "12.525 NZD",
+"note": "Dự toán chi phí 1 người trong 13 tuần (thuê nhà Avondale, Auckland), gồm phí visa, đánh giá bằng cấp, sinh hoạt; chưa gồm vé máy bay, y tế"
+},
+{
+"program": "Định cư New Zealand diện tay nghề",
+"amount": "22.726 NZD",
+"note": "Con số minh họa cho gia đình 4 người; chưa gồm vé máy bay, điện nước, y tế"
+}
+],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Giúp khách dự trù ngân sách định cư New Zealand theo từng diện để chọn lộ trình phù hợp với tài chính gia đình.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "d6a276b2e7a2",
 "company": "americanplus",
 "src": "web",

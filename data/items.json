@@ -1,5 +1,54 @@
 [
 {
+"id": "bb37acc4b5de",
+"company": "uca",
+"src": "web",
+"outlet": "",
+"title": "Visa Talent Pháp 2026: 10 diện, điều kiện, phí và diện hợp với người Việt",
+"url": "https://uca.com.vn/dinh-cu-phap/visa-talent-phap/",
+"date": "2026-12-21T04:19:45+00:00",
+"cats": [
+"Định cư Pháp"
+],
+"summary": "Visa Talent Pháp (Passeport Talent) là thẻ cư trú nhiều năm, cho phép người nước ngoài sống và làm việc tại Pháp tối đa 4 năm cùng vợ/chồng và con dưới 18 tuổi. Hiện có 10 diện, phần lớn dành cho người đã có hợp đồng lương từ 39.582 EUR/năm hoặc bằng Thạc sĩ. Với chủ doanh[...] ",
+"programs": [
+"ie_it"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [
+"39.582 EUR"
+],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Hướng dẫn / Kiến thức"
+],
+"ai": {
+"programs": [
+"Visa Talent Pháp (Passeport Talent)"
+],
+"prices": [
+{
+"program": "Visa Talent Pháp (Passeport Talent)",
+"amount": "39.582 EUR/năm",
+"note": "Mức lương tối thiểu theo hợp đồng cho phần lớn diện, không phải phí dịch vụ"
+}
+],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Giới thiệu 10 diện Visa Talent Pháp, điều kiện và chi phí, giúp người Việt chọn diện phù hợp để sống và làm việc tại Pháp cùng gia đình.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "7b9abd9072b5",
 "company": "bsop",
 "src": "web",

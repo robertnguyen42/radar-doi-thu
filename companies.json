@@ -111,6 +111,48 @@
    "feed": "",
    "q": "\"IMM Group\" định cư",
    "fb": "https://www.facebook.com/immgroup.vn"
+  },
+  {
+   "id": "newace",
+   "name": "New Ace",
+   "web": "https://newace.com.vn",
+   "feed": "https://newace.com.vn/feed/",
+   "q": "\"New Ace\" định cư Úc OR visa 482"
+  },
+  {
+   "id": "johnhu",
+   "name": "John Hu",
+   "web": "https://johnhu.com.vn",
+   "feed": "https://johnhu.com.vn/feed/",
+   "q": "\"John Hu\" định cư"
+  },
+  {
+   "id": "canadapr",
+   "name": "CanadaPR",
+   "web": "https://canadapr.vn",
+   "feed": "https://canadapr.vn/feed/",
+   "q": "\"CanadaPR\" định cư Canada"
+  },
+  {
+   "id": "vicpartners",
+   "name": "Vic and Partners",
+   "web": "https://www.vicandpartners.com",
+   "feed": "https://www.vicandpartners.com/feed/",
+   "q": "\"Vic and Partners\" OR \"Vic & Partners\" định cư"
+  },
+  {
+   "id": "goldenimmi",
+   "name": "Golden Immi",
+   "web": "https://dinhcuquocte.com",
+   "feed": "https://dinhcuquocte.com/feed/",
+   "q": "\"Golden Immi\" định cư"
+  },
+  {
+   "id": "idc",
+   "name": "IDC (Di trú IDC)",
+   "web": "https://ditruidc.com",
+   "feed": "https://ditruidc.com/feed/",
+   "q": "\"Di trú IDC\" OR \"IDC Immigration\" định cư"
   }
  ]
 }

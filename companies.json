@@ -152,7 +152,16 @@
    "name": "IDC (Di trú IDC)",
    "web": "https://ditruidc.com",
    "feed": "https://ditruidc.com/feed/",
-   "q": "\"Di trú IDC\" OR \"IDC Immigration\" định cư"
+   "q": "\"Di trú IDC\" OR \"IDC Immigration\" định cư",
+   "fb": "https://www.facebook.com/ditruidc"
+  },
+  {
+   "id": "iqi",
+   "name": "IQI Vietnam",
+   "web": "",
+   "feed": "",
+   "q": "\"IQI Vietnam\" OR \"IQI Việt Nam\" bất động sản quốc tế OR định cư",
+   "fb": "https://www.facebook.com/IQIVietnam"
   }
  ]
 }

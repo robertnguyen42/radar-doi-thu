@@ -1,5 +1,51 @@
 [
 {
+"id": "ca0e7452a77d",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Manitoba mở cổng xin thư hỗ trợ giấy phép lao động mở theo MWTB",
+"url": "https://canadapr.vn/dinh-cu-canada/manitoba-mo-cong-xin-thu-ho-tro-giay-phep-lao-dong-mo-theo-mwtb",
+"date": "2026-12-22T18:40:57+00:00",
+"cats": [
+"Định cư Canada",
+"giấy phép lao động mở",
+"IRCC",
+"Manitoba",
+"MPNP"
+],
+"summary": "Người từng nhận thư hỗ trợ TPP năm 2024 hoặc 2025 của Manitoba nay có thể xin thư mới để nộp giấy phép lao động mở tối đa hai năm. Bài viết Manitoba mở cổng xin thư hỗ trợ giấy phép lao động mở theo MWTB đã xuất hiện đầu tiên vào ngày CAPR . Ngày 21 tháng 12 năm 2026, chương trình đề cử tỉnh bang Manitoba (MPNP) thông báo đã mở cổng trực tuyến để lao động nước ngoài đủ điều kiện xin thư hỗ trợ giấy phép lao động theo chính sách công tạm thời Manitoba Workforce Transition Bridge (MWTB). Có thư này, người lao động được nộp hồ sơ lên Bộ Di trú, Tị nạn và Quốc tịch Canada (IRCC) để xin giấy phép lao động mở chỉ dành cho Manitoba, thời hạn tối đa hai năm . Cổng này không mở cho tất cả mọi người. Chỉ những ai từng nhận thư hỗ trợ của Manitoba trong năm 2024 hoặc 2025 theo chính sách tạm thời dành cho ứng viên tiềm năng của chương trình đề cử tỉnh bang (gọi tắt là TPP, nay đã hết hiệu lực), và có giấy phép lao động cấp theo diện này đã hết hạn hoặc sẽ hết hạn trong vòng 60 ngày tới, mới được gửi yêu cầu. Theo thông báo của MPNP, người xin thư mới phải đáp ứng đồng thời tất cả các điều kiện sau: Đã nhận thư hỗ trợ của Manitoba theo TPP năm 2024 hoặc 2025; Đã được cấp giấy phép lao động theo TPP và giấy phép này đã hết hạn hoặc sẽ hết hạn trong vòng 60 ngày tới; Đang làm việc toàn thời gian tại Manitoba (tối thiểu 30 giờ mỗi tuần) và có thư mời tiếp tục làm việc từ chủ lao động; Đáp ứng tiêu chí của MPNP và có hồ sơ bày tỏ nguyện vọng (EOI) đang còn hiệu lực; Chưa được MPNP đề cử. Mẫu",
+"programs": [
+"pnp"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách"
+],
+"ai": {
+"programs": [
+"Manitoba Workforce Transition Bridge (MWTB)",
+"Chương trình đề cử tỉnh bang Manitoba (MPNP)"
+],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Cập nhật việc Manitoba mở cổng xin thư hỗ trợ giấy phép lao động mở theo MWTB để người từng nhận thư TPP năm 2024–2025 kiểm tra điều kiện và nộp hồ sơ.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "31edafe8760d",
 "company": "canadapr",
 "src": "web",

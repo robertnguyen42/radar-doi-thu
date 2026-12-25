@@ -1,5 +1,52 @@
 [
 {
+"id": "9d7bcddf2baf",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Canada gia hạn biện pháp giấy phép lao động cho ứng viên PNP đến 2027",
+"url": "https://canadapr.vn/dinh-cu-canada/canada-gia-han-bien-phap-giay-phep-lao-dong-cho-ung-vien-pnp-den-2027",
+"date": "2026-12-24T18:11:29+00:00",
+"cats": [
+"Định cư Canada",
+"Express Entry",
+"giấy phép lao động",
+"IRCC",
+"PNP"
+],
+"summary": "Ứng viên PNP và vợ/chồng được xin giấy phép lao động trong Canada khi chưa có thư AOR, nay kéo dài đến ngày 31 tháng 12 năm 2027. Bài viết Canada gia hạn biện pháp giấy phép lao động cho ứng viên PNP đến 2027 đã xuất hiện đầu tiên vào ngày CAPR . Ứng viên được tỉnh bang đề cử (PNP) cùng vợ/chồng hoặc người phối ngẫu sẽ có thêm một năm để nộp một số loại giấy phép lao động ngay tại Canada mà không cần chờ thư xác nhận đã nhận hồ sơ thường trú (AOR). Biện pháp tạm thời này lẽ ra hết hạn vào ngày 31 tháng 12 năm 2026, nay được kéo dài đến hết ngày 31 tháng 12 năm 2027 . Thông tin được Bộ Di trú, Tị nạn và Quốc tịch Canada (IRCC) cập nhật vào Bản tin nghiệp vụ số 699 (Operational Bulletin 699) ngày 23 tháng 12 năm 2026. Mục tiêu là giúp người đang chờ xét thường trú tránh bị gián đoạn công việc vì hồ sơ xử lý chậm. Ai được áp dụng và nộp gì thay cho AOR Biện pháp có hiệu lực từ ngày 9 tháng 6 năm 2026, dành cho người đã nộp hồ sơ thường trú qua PNP, dù theo luồng cơ bản (base) hay luồng liên kết với Express Entry (enhanced). Các loại đơn xin giấy phép lao động nộp từ trong Canada được áp dụng gồm: Giấy phép lao động mở chuyển tiếp dành cho ứng viên PNP (PNP bridging open work permit); Giấy phép lao động gắn với chủ lao động cụ thể dành cho ứng viên PNP có thư đề cử đã hết hạn; Giấy phép lao động mở cho vợ/chồng hoặc người phối ngẫu đủ điều kiện của đương đơn chính diện PNP. Nếu chưa nhận được AOR, người nộp đơn có thể thay bằng cả hai giấy tờ sau: Bản sao email xác nhận hồ sơ thư",
+"programs": [
+"eb3",
+"pnp",
+"ee",
+"ca_work"
+],
+"p4": [
+"product"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách"
+],
+"ai": {
+"programs": [
+"Đề cử tỉnh bang Canada (PNP)"
+],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Cập nhật việc Canada gia hạn đến 31/12/2027 biện pháp cho ứng viên PNP và vợ/chồng xin giấy phép lao động trong Canada mà không cần thư AOR, giúp khách yên tâm theo đuổi lộ trình PNP.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "4df83ddbd90f",
 "company": "canadapr",
 "src": "web",

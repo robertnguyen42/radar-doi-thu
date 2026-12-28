@@ -1,5 +1,139 @@
 [
 {
+"id": "00c9ddcdfe79",
+"company": "uca",
+"src": "web",
+"outlet": "",
+"title": "Chi phí định cư Pháp cho gia đình 2026: khoảng 90.000 EUR gồm những gì?",
+"url": "https://uca.com.vn/dinh-cu-phap/chi-phi-dinh-cu-phap/",
+"date": "2026-12-29T04:40:12+00:00",
+"cats": [
+"Định cư Pháp"
+],
+"summary": "Chi phí định cư Pháp cho một gia đình theo diện nhà sáng lập Passeport Talent nằm quanh mức khoảng 90.000 EUR cho giai đoạn đầu, gồm chi phí dự án, hồ sơ và sinh hoạt ban đầu. Phần lớn số tiền này là tiền để cả nhà sống và vận hành dự án tại Pháp,[...] ",
+"programs": [
+"ie_it"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [
+"90.000 EUR",
+"90.000 EUR"
+],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Hướng dẫn / Kiến thức"
+],
+"ai": {
+"programs": [
+"Passeport Talent Pháp (diện nhà sáng lập)"
+],
+"prices": [
+{
+"program": "Passeport Talent Pháp (diện nhà sáng lập)",
+"amount": "khoảng 90.000 EUR",
+"note": "Cho gia đình, giai đoạn đầu; gồm chi phí dự án, hồ sơ và sinh hoạt ban đầu"
+}
+],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Định cư Pháp cả gia đình qua diện nhà sáng lập với chi phí khoảng 90.000 EUR là khả thi, phần lớn là tiền sinh hoạt và vận hành dự án.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
+"id": "4e569f88f1a2",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Hộ chiếu Canada tròn 165 tuổi, thêm nhiều người Mỹ có thể được cấp",
+"url": "https://canadapr.vn/dinh-cu-canada/ho-chieu-canada-tron-165-tuoi-them-nhieu-nguoi-my-co-the-duoc-cap",
+"date": "2026-12-28T20:41:34+00:00",
+"cats": [
+"Định cư Canada",
+"Bill C-3",
+"hộ chiếu Canada",
+"IRCC",
+"Quốc tịch Canada"
+],
+"summary": "Năm 2027, hộ chiếu Canada tròn 165 năm. Nhờ Bill C-3, nhiều người Mỹ có tổ tiên Canada có thể đã là công dân và được cấp hộ chiếu. Bài viết Hộ chiếu Canada tròn 165 tuổi, thêm nhiều người Mỹ có thể được cấp đã xuất hiện đầu tiên vào ngày CAPR . Năm 2027, hộ chiếu Canada tròn 165 năm tuổi. Điều thú vị là cuốn hộ chiếu này ra đời vì nhu cầu của phía Mỹ, còn ngày nay chính người Mỹ lại đang là nhóm hưởng lợi nhiều nhất từ quy định mới về quốc tịch theo huyết thống của Canada. Canada cấp những hộ chiếu đầu tiên vào năm 1862, khi Nội chiến Mỹ đang diễn ra. Đó chỉ là một tờ giấy chứng nhận có đóng dấu chính thức. Hồ sơ lưu trữ chỉ ghi lại năm, không còn ngày cụ thể và cũng không nêu tên người đầu tiên được cấp. Một cuốn hộ chiếu được định hình bởi biên giới Trước năm 1862, người Canada qua Mỹ không cần hộ chiếu. Khi đó họ là thần dân Anh và chỉ cần giấy tờ thông hành nếu sang châu Âu. Nội chiến Mỹ làm thay đổi điều này: chính quyền Mỹ muốn kiểm tra chặt hơn danh tính những người đến từ Canada. Cùng năm 1862, Toàn quyền Canada khi đó là Tử tước Monck lập ra hệ thống cấp hộ chiếu tập trung. Trong khoảng 50 năm, hộ chiếu Canada chỉ là một “thư thỉnh cầu” do Toàn quyền ký, in trên một trang giấy có đóng dấu. Số lượng cấp ra ít đến mức những năm đầu rất khó truy lại. Theo tài liệu lịch sử hộ chiếu của chính Canada, doanh thu từ hộ chiếu năm 1878 chỉ là 50 đô la; với mức phí 1 đô la mỗi cuốn, cả năm chỉ có khoảng 50 hộ chiếu được cấp. Các mốc thay đổi tiếp theo: 1915: Canada chuyển sang ",
+"programs": [],
+"p4": [],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách"
+],
+"ai": {
+"programs": [],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Cập nhật Bill C-3 về quốc tịch Canada theo huyết thống giúp nhiều người có tổ tiên Canada có thể được cấp hộ chiếu.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
+"id": "b7b2d78077ab",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Quebec tăng phí nhập cư 3,15% từ ngày 1 tháng 1 năm 2027",
+"url": "https://canadapr.vn/dinh-cu-canada/quebec-tang-phi-nhap-cu-315-tu-ngay-1-thang-1-nam-2027",
+"date": "2026-12-28T17:11:38+00:00",
+"cats": [
+"Định cư Canada",
+"Bảo lãnh gia đình",
+"CAQ",
+"CSQ",
+"Phí nhập cư"
+],
+"summary": "Từ ngày 1 tháng 1 năm 2027, Quebec tăng 3,15% phí hồ sơ CSQ, CAQ và bảo lãnh gia đình; phí thẩm định văn bằng tăng khoảng 36%. Bài viết Quebec tăng phí nhập cư 3,15% từ ngày 1 tháng 1 năm 2027 đã xuất hiện đầu tiên vào ngày CAPR . Kể từ ngày 1 tháng 1 năm 2027 , chính quyền Quebec sẽ tăng 3,15% phí xử lý hồ sơ tuyển chọn thường trú, bảo lãnh gia đình và tuyển chọn tạm trú. Bộ Nhập cư và Hội nhập Quebec (Ministère de l’Immigration et de l’Intégration, MII) công bố quyết định này trong thông cáo báo chí ngày 21 tháng 12 năm 2026. Riêng phí đánh giá so sánh văn bằng cho bậc học hoàn thành ngoài Quebec tăng mạnh hơn nhiều, khoảng 36%, từ 141 lên 192 đô la. Theo bộ, mức tăng này phản ánh chi phí xử lý thực tế và bù phần phí trước đây chưa theo kịp. Mức phí hiện hành vẫn áp dụng đến hết ngày 31 tháng 12 năm 2026. Tuy nhiên, thông cáo không nói rõ hồ sơ nộp trước ngày 1 tháng 1 nhưng được tiếp nhận hoặc xử lý sau mốc này sẽ tính theo mức phí nào. Mức phí mới cụ thể Bảng dưới đây so sánh phí hiện tại với phí áp dụng từ ngày 1 tháng 1 năm 2027 theo biểu phí cập nhật của bộ (đơn vị: đô la Canada). Khoản tăng lớn nhất thuộc về diện nhà đầu tư, thêm 575 đô la, trong khi phần lớn các khoản khác chỉ tăng vài đô la. Loại phí Phí mới Phí cũ Mức tăng Nhập cư thường trú Lao động tay nghề 970 940 30 Nhà đầu tư 18.816 18.241 575 Doanh nhân hoặc lao động tự doanh 1.312 1.272 40 Mỗi thành viên gia đình đi kèm đương đơn chính* 207 201 6 Chủ lao động: xác nhận lời mời làm việc lâu dài 240 233 7 Cam ",
+"programs": [],
+"p4": [
+"price"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách"
+],
+"ai": {
+"programs": [],
+"prices": [
+{
+"program": "Phí thẩm định văn bằng Quebec",
+"amount": "192 CAD",
+"note": "Phí chính phủ, tăng từ 141 CAD từ 01/01/2027"
+}
+],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Quebec tăng 3,15% phí hồ sơ CSQ, CAQ, bảo lãnh gia đình từ 01/01/2027, khuyến khích khách nộp hồ sơ sớm trước khi phí tăng.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "d732ec42fec4",
 "company": "newachieve",
 "src": "web",

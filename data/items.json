@@ -1,5 +1,47 @@
 [
 {
+"id": "256b88812273",
+"company": "uca",
+"src": "web",
+"outlet": "",
+"title": "Cuộc sống ở Pháp: chi phí, giáo dục, y tế cho gia đình Việt",
+"url": "https://uca.com.vn/dinh-cu-phap/cuoc-song-phap/",
+"date": "2026-12-30T01:56:39+00:00",
+"cats": [
+"Định cư Pháp"
+],
+"summary": "Cuộc sống Pháp cho gia đình Việt ra sao? Chi phí thuê nhà, trường công miễn phí, bảo hiểm y tế, trợ cấp gia đình và điều cần chuẩn bị trước khi sang. ",
+"programs": [
+"ie_it"
+],
+"p4": [
+"product",
+"price",
+"promotion"
+],
+"prices": [],
+"offers": [
+"miễn phí"
+],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Khác"
+],
+"ai": {
+"programs": [],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Giới thiệu chi phí, giáo dục, y tế và trợ cấp tại Pháp để gia đình Việt chuẩn bị định cư Pháp.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "00c9ddcdfe79",
 "company": "uca",
 "src": "web",
@@ -45,6 +87,88 @@
 "event": null,
 "content_type": "Hướng dẫn / Kiến thức",
 "message": "Định cư Pháp cả gia đình qua diện nhà sáng lập với chi phí khoảng 90.000 EUR là khả thi, phần lớn là tiền sinh hoạt và vận hành dự án.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
+"id": "d8f0198422b7",
+"company": "newachieve",
+"src": "web",
+"outlet": "",
+"title": "Thang điểm định cư Úc – Hướng dẫn cách tính và những thay đổi từ 01/07/2027",
+"url": "https://newachieve.vn/thang-diem-dinh-cu-uc/",
+"date": "2026-12-29T02:10:24+00:00",
+"cats": [
+"Định cư Úc"
+],
+"summary": "Tra cứu thang điểm định cư Úc diện tay nghề 189, 190, 491. Hướng dẫn tự tính điểm, cách cải thiện hồ sơ và cập nhật thay đổi từ 01/07/2027. Thang điểm định cư Úc hiện yêu cầu tối thiểu 65 điểm để được xem xét mời nộp visa 189 diện tính điểm, 190 hoặc 491. Đạt ngưỡng này chưa bảo đảm có thư mời. Hãy tính phần điểm có chứng cứ trước, rồi xét điểm đề cử hoặc bảo lãnh riêng cho từng visa. Nộp đơn visa từ 01/07/2027 , bạn dùng bảng mới ở mục 4 dù đã gửi EOI trước đó. Bộ Nội vụ Úc đã công bố cách tính mới. Đừng dùng ngưỡng 65 hiện hành để đánh giá tổng điểm mới. 1. Thang điểm định cư Úc áp dụng cho những visa nào? Points Test quy đổi các tiêu chí như tuổi, tiếng Anh và kinh nghiệm thành điểm để lựa chọn ứng viên. Visa Tính điểm? Bạn cần kiểm tra gì? 189 · Points-tested Có Nghề, đánh giá tay nghề và thư mời độc lập 190 Có Tiêu chí đề cử của bang hoặc vùng lãnh thổ 491 Có Đề cử của bang hoặc bảo lãnh của người thân đủ điều kiện 482 Không Công việc và doanh nghiệp bảo lãnh 186 Không Điều kiện thường trú theo dòng doanh nghiệp đề cử 494 Không Vị trí được bảo lãnh tại vùng chỉ định 191 · Regional Provisional Không Điều kiện chuyển tiếp từ 491 hoặc 494 Đối chiếu ngày 25/12/2026 · SkillSelect và visa doanh nghiệp bảo lãnh. Thư mời làm việc từ doanh nghiệp không thay thế đề cử của bang. 2. Đủ 65 điểm thì có thể nộp đơn visa ngay không? Tra nghề, chuẩn bị kết quả đánh giá tay nghề và bằng chứng tiếng Anh trước khi gửi thư bày tỏ nguyện vọng (Expression of Interest, gọi tắt là EOI) trên Skil",
+"programs": [
+"au_skill"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách",
+"Hướng dẫn / Kiến thức"
+],
+"ai": {
+"programs": [
+"Visa 189 Úc",
+"Visa 190 Úc",
+"Visa 491 Úc"
+],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Hướng dẫn tự tính điểm định cư Úc diện tay nghề và cập nhật thang điểm mới từ 01/07/2027 để khách chuẩn bị hồ sơ.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
+"id": "6bc6ff5f8299",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Đảo Hoàng tử Edward siết quy định với chủ thuê lao động nước ngoài",
+"url": "https://canadapr.vn/dinh-cu-canada/dao-hoang-tu-edward-siet-quy-dinh-voi-chu-thue-lao-dong-nuoc-ngoai",
+"date": "2026-12-28T21:11:05+00:00",
+"cats": [
+"Định cư Canada",
+"Chủ lao động",
+"Lao động tạm thời nước ngoài",
+"LMIA",
+"Prince Edward Island"
+],
+"summary": "Từ ngày 31 tháng 1 năm 2027, hầu hết chủ lao động ở P.E.I. tuyển người nước ngoài phải đăng ký với tỉnh; vi phạm có thể bị phạt tiền. Bài viết Đảo Hoàng tử Edward siết quy định với chủ thuê lao động nước ngoài đã xuất hiện đầu tiên vào ngày CAPR . Từ ngày 31 tháng 1 năm 2027 , phần lớn chủ lao động tại tỉnh Đảo Hoàng tử Edward (Prince Edward Island, viết tắt P.E.I.) có tuyển dụng hoặc đang thuê người nước ngoài sẽ phải đăng ký với chính quyền tỉnh và được cấp giấy chứng nhận đăng ký. Doanh nghiệp nào thuộc diện phải đăng ký mà chưa làm trước ngày 1 tháng 4 năm 2027 sẽ bị coi là vi phạm luật. Quy định này nằm trong giai đoạn 2 của Đạo luật Bảo vệ Lao động Tạm thời Nước ngoài (Temporary Foreign Worker Protection Act, TFWPA) của tỉnh. Ngoài việc đăng ký, giai đoạn này còn buộc chủ lao động lưu giữ hồ sơ và đặt ra mức phạt hành chính khi vi phạm. Chính quyền P.E.I. công bố các biện pháp mới trong thông cáo báo chí ngày 23 tháng 12 năm 2026, kèm thông tin chi tiết trên trang web về đạo luật này. Chủ lao động cần làm gì Cổng đăng ký trực tuyến mở từ ngày 31 tháng 1 năm 2027. Chủ lao động có thời gian ân hạn đến ngày 1 tháng 4 năm 2027 để hoàn tất. Khi đăng ký, doanh nghiệp phải khai thông tin về hoạt động kinh doanh, cách thức tuyển dụng, các vị trí liên quan và số lao động nước ngoài đang thuê hoặc dự kiến thuê. Yêu cầu này áp dụng cả khi chủ lao động tự tuyển trực tiếp lẫn khi giao cho bên thứ ba tuyển thay. Sau khi đăng ký, tên doanh nghiệp sẽ xuất hiện công khai trong Sổ đăng k",
+"programs": [],
+"p4": [],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Hướng dẫn / Kiến thức"
+],
+"ai": {
+"programs": [],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Cập nhật quy định mới của P.E.I. buộc chủ lao động thuê người nước ngoài đăng ký với tỉnh từ 31/01/2027.",
 "risk_claims": []
 },
 "ai_v": 1

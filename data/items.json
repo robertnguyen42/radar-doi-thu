@@ -1,5 +1,50 @@
 [
 {
+"id": "2bb11050885e",
+"company": "canadapr",
+"src": "web",
+"outlet": "",
+"title": "Northwest Territories ấn định vòng mời NTNP đầu tiên năm 2027",
+"url": "https://canadapr.vn/dinh-cu-canada/northwest-territories-an-dinh-vong-moi-ntnp-dau-tien-nam-2027",
+"date": "2026-12-31T11:11:04+00:00",
+"cats": [
+"Định cư Canada",
+"giấy phép lao động",
+"Northwest Territories",
+"PNP"
+],
+"summary": "NTNP sẽ mời ứng viên diện Employer-Driven Stream vào ngày 20 tháng 1 năm 2027. Hạn nộp hồ sơ EOI là ngày 18 tháng 1. Bài viết Northwest Territories ấn định vòng mời NTNP đầu tiên năm 2027 đã xuất hiện đầu tiên vào ngày CAPR . Chương trình đề cử tỉnh bang của Northwest Territories (NTNP) sẽ tổ chức vòng mời đầu tiên của năm 2027 vào ngày 20 tháng 1 , dành cho diện Employer-Driven Stream (EDS), tức diện có chủ lao động bảo lãnh. Ứng viên muốn được xét trong vòng này phải nộp hồ sơ bày tỏ nguyện vọng (EOI) chậm nhất ngày 18 tháng 1 năm 2027. Thông tin được Bộ Giáo dục, Văn hóa và Việc làm (ECE) của Northwest Territories đăng trên Instagram ngày 18 tháng 12 năm 2026. Trang EOI của NTNP cũng đã cập nhật ngày rút hồ sơ. Ai đã có hồ sơ trong hệ thống và cần sửa thông tin thì không chỉnh trực tiếp được. Họ phải gửi email đến immigration@gov.nt.ca để yêu cầu rút hồ sơ hiện tại, sau đó nộp một hồ sơ EOI mới. Chính quyền Northwest Territories chưa cho biết vòng này sẽ phát bao nhiêu thư mời. Tính đến thời điểm bài gốc được đăng, NTNP cũng chưa công bố lịch các vòng tiếp theo trong năm 2027 và chưa tiết lộ số suất đề cử được cấp cho năm này. Ứng viên được chọn và nhận đề cử của vùng lãnh thổ có thể nộp hồ sơ thường trú nhân (PR) lên chính phủ liên bang. Người đang ở Canada khi được đề cử còn có thể đủ điều kiện xin giấy phép lao động mở chuyển tiếp (bridging open work permit) để tiếp tục làm việc trong lúc chờ kết quả PR. Cách được xét chọn trong diện Employer-Driven Stream EDS gồm ba nh",
+"programs": [
+"eb3",
+"pnp",
+"ca_work"
+],
+"p4": [
+"product"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Tin chính sách"
+],
+"ai": {
+"programs": [
+"NTNP Employer-Driven Stream"
+],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Tin chính sách",
+"message": "Cập nhật lịch vòng mời NTNP đầu tiên năm 2027 (20/1, hạn EOI 18/1) để ứng viên diện chủ lao động bảo lãnh kịp chuẩn bị hồ sơ.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
 "id": "3897889ab3fe",
 "company": "uca",
 "src": "web",
@@ -3766,6 +3811,48 @@
 "event": null,
 "content_type": "Câu chuyện thành công",
 "message": "IDC chứng minh năng lực qua 5 hồ sơ EB3 nhận Case Number, mời khách tham gia vị trí Boucher Brothers.",
+"risk_claims": []
+},
+"ai_v": 1
+},
+{
+"id": "3ce75eca2a88",
+"company": "victory",
+"src": "web",
+"outlet": "",
+"title": "Đầu tư EB-5 vùng thất nghiệp cao (HUA): Chi phí, lợi ích và rủi ro năm 2027",
+"url": "https://dinhcucacnuoc.com/dau-tu-eb5-vung-ty-le-that-nghiep-cao/",
+"date": "2026-12-24T06:28:54+00:00",
+"cats": [
+"Tin tức Mỹ",
+"Tin tức"
+],
+"summary": "Đầu tư EB-5 vùng thất nghiệp cao (High-Unemployment Area – HUA) là hình thức đầu tư định cư Mỹ vào khu vực có tỷ lệ thất nghiệp bình quân gia quyền đạt ít nhất 150% mức trung bình toàn quốc. Từ ngày 01/01/2027, mức vốn đầu tư tối thiểu vào dự án HUA đủ điều[...] ",
+"programs": [
+"eb5"
+],
+"p4": [
+"product",
+"price"
+],
+"prices": [],
+"offers": [],
+"places": [],
+"event": false,
+"event_dates": [],
+"risk": [],
+"ctype": [
+"Khác"
+],
+"ai": {
+"programs": [
+"EB-5"
+],
+"prices": [],
+"offers": [],
+"event": null,
+"content_type": "Hướng dẫn / Kiến thức",
+"message": "Giải thích chi phí, lợi ích và rủi ro khi đầu tư EB-5 vào vùng thất nghiệp cao (HUA) trước thay đổi mức vốn từ 01/01/2027, thúc đẩy khách cân nhắc đầu tư sớm.",
 "risk_claims": []
 },
 "ai_v": 1
